@@ -35,7 +35,8 @@ Rocket launches are among the most complex engineering endeavors. Predicting lau
 nasa-rocket-analysis/
 │
 ├── data/
-│   └── rocket_launch_data.csv              # 5,000 rocket launch records
+│   ├── rocket_launch_data.csv              # 5,000 rocket launch records
+│   └── generate_data.py                     # Synthetic rocket data generator
 │
 ├── models/                                  # Serialized trained models
 │   ├── best_classifier.pkl                  # XGBoost (best: 97.2%)
@@ -52,9 +53,6 @@ nasa-rocket-analysis/
 │
 ├── src/
 │   └── rocket_ml_pipeline.py               # Full ML pipeline (20 steps)
-│
-├── data/
-│   └── generate_data.py                     # Synthetic rocket data generator
 │
 ├── app/
 │   └── app.py                              # Streamlit dashboard
@@ -155,7 +153,7 @@ nasa-rocket-analysis/
 
 ```bash
 # 1. Clone & enter
-git clone https://github.com/yourusername/nasa-rocket-analysis.git
+git clone https://github.com/basitali08/nasa-rocket-analysis.git
 cd nasa-rocket-analysis
 
 # 2. Install dependencies
@@ -186,3 +184,10 @@ streamlit run app/app.py
 ## License
 
 MIT License — free for academic and commercial use.
+
+---
+
+<p align="center">
+<b>Built by Basit Ali</b> · <a href="https://github.com/basitali08">GitHub</a> · <a href="mailto:whoisbasit@gmail.com">Email</a><br>
+<sub>Aerospace Machine Learning · MS Data Science Portfolio</sub>
+</p>
